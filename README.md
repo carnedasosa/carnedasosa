@@ -8,6 +8,9 @@ Sono Alessio, sviluppatore software di Bari. Mi sono laureato in Informatica e T
 **HERA.** Dashboard per medici e psicologi che seguono persone anziane, il mio progetto di tesi. Ho sviluppato il frontend, con dati simulati. Il codice è privato.
 [Demo](https://hera-dashboard-demo.vercel.app)
 
+**Casa Mezzaluce.** Sito di una casa vacanze inventata a Bari, in italiano e inglese: foto e colori cambiano con l'ora del giorno. Ha una mappa dei dintorni e un modulo di richiesta simulato. Sviluppato con Claude Code come assistente; le foto sono generate con l'intelligenza artificiale.
+[Demo](https://casa-mezzaluce.vercel.app) · [Codice](https://github.com/carnedasosa/casa-mezzaluce)
+
 ## Contatti
 
 [LinkedIn](https://www.linkedin.com/in/alessio-tesoro-b39ab72b1)
