@@ -11,8 +11,8 @@ Sono Alessio, sviluppatore software di Bari. Mi sono laureato in Informatica e T
 **Casa Mezzaluce.** Sito di una casa vacanze inventata a Bari, in italiano e inglese. Racconta le stanze una alla volta e ha una mappa dei dintorni e un modulo di richiesta simulato. Sviluppato con Claude Code come assistente; le foto sono generate con l'intelligenza artificiale.
 [Demo](https://casa-mezzaluce.vercel.app) · [Codice](https://github.com/carnedasosa/casa-mezzaluce)
 
-**Onde Medie.** Sito di un bar inventato, costruito attorno a una vecchia radio: si sceglie la serata trascinando l'indice sulla scala. Le date del programma si calcolano da sole e le prenotazioni, simulate, sono controllate sul server. Sviluppato con Claude Code come assistente; le foto sono generate con l'intelligenza artificiale.
-[Demo](https://onde-medie.vercel.app) · [Codice](https://github.com/carnedasosa/onde-medie)
+**TORNO.** Sito di un listening bar inventato. Le foto entrano a retino, una tenda nera separa le pagine e tutte le animazioni sono scritte senza librerie. La prenotazione è simulata e controllata sul server. Sviluppato con Claude Code come assistente; le foto sono generate con l'intelligenza artificiale.
+[Demo](https://torno-bar.vercel.app) · [Codice](https://github.com/carnedasosa/torno)
 
 ## Contatti
 
